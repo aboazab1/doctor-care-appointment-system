@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  <!-- الصفحة الرئيسية -->
+  <url>
+    <loc>https://yourdomain.com/</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yourdomain.com/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourdomain.com/?lang=en" />
+  </url>
+  
+  <!-- صفحة من نحن -->
+  <url>
+    <loc>https://yourdomain.com/about</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yourdomain.com/about?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourdomain.com/about?lang=en" />
+  </url>
+  
+  <!-- صفحة الخدمات -->
+  <url>
+    <loc>https://yourdomain.com/services</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yourdomain.com/services?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourdomain.com/services?lang=en" />
+  </url>
+  
+  <!-- صفحة التواصل -->
+  <url>
+    <loc>https://yourdomain.com/contact</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yourdomain.com/contact?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourdomain.com/contact?lang=en" />
+  </url>
+  
+  <!-- صفحة الحجز -->
+  <url>
+    <loc>https://yourdomain.com/booking</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yourdomain.com/booking?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourdomain.com/booking?lang=en" />
+  </url>
+  
+  <!-- صفحات الخدمات الفرعية -->
+  <url>
+    <loc>https://yourdomain.com/services/cardiology</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://yourdomain.com/services/neurology</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://yourdomain.com/services/orthopedics</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://yourdomain.com/services/pediatrics</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://yourdomain.com/services/dermatology</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://yourdomain.com/services/internal</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+</urlset>
+
+

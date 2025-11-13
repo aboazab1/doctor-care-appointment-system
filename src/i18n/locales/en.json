@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Welcome to Doctor Care Center",
+    "subtitle": "We provide the best medical services with a team of specialized doctors",
+    "cta": "Book Your Appointment",
+    "learnMore": "Learn More"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "A specialized medical center providing high-quality medical services",
+    "description": "At Doctor Care Center, we believe that health is the most precious thing a person possesses, so we strive to provide the best medical services using the latest technologies and best medical practices. Our team of specialized doctors works hard to ensure you receive the best possible medical care.",
+    "mission": "Our Mission",
+    "missionText": "To provide distinguished and specialized medical care for all patients with a focus on quality and efficiency",
+    "vision": "Our Vision",
+    "visionText": "To be the leading medical center in the region by providing advanced and specialized medical services",
+    "values": "Our Values",
+    "valuesText": "Quality, credibility, transparency, and attention to each patient as an individual with their specific needs"
+  },
+  "services": {
+    "title": "Our Medical Services",
+    "subtitle": "We provide a comprehensive range of specialized medical services",
+    "cardiology": {
+      "title": "Cardiology",
+      "description": "Diagnosis and treatment of heart and cardiovascular diseases"
+    },
+    "neurology": {
+      "title": "Neurology",
+      "description": "Treatment of nervous system and brain diseases"
+    },
+    "orthopedics": {
+      "title": "Orthopedics",
+      "description": "Treatment of bone and joint injuries and problems"
+    },
+    "pediatrics": {
+      "title": "Pediatrics",
+      "description": "Specialized medical care for children"
+    },
+    "dermatology": {
+      "title": "Dermatology",
+      "description": "Diagnosis and treatment of skin and hair problems"
+    },
+    "internal": {
+      "title": "Internal Medicine",
+      "description": "Diagnosis and treatment of internal diseases"
+    }
+  },
+  "booking": {
+    "title": "Book Your Appointment",
+    "subtitle": "Book your appointment easily and quickly",
+    "form": {
+      "name": "Full Name",
+      "phone": "Phone Number",
+      "doctor": "Select Doctor",
+      "date": "Date",
+      "time": "Time",
+      "message": "Additional Message (Optional)",
+      "submit": "Book Appointment",
+      "success": "Appointment booked successfully! We will contact you soon",
+      "error": "An error occurred while booking. Please try again"
+    },
+    "doctors": {
+      "select": "Select Doctor",
+      "drAhmed": "Dr. Ahmed Mohammed - Cardiologist",
+      "drFatima": "Dr. Fatima Ali - Neurologist",
+      "drOmar": "Dr. Omar Hassan - Orthopedist",
+      "drLayla": "Dr. Layla Ahmed - Pediatrician"
+    }
+  },
+  "testimonials": {
+    "title": "Client Testimonials",
+    "subtitle": "What our patients say about our services"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We are here to serve you",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Working Hours",
+    "whatsapp": "WhatsApp",
+    "messenger": "Messenger",
+    "call": "Call"
+  },
+  "footer": {
+    "description": "A specialized medical center providing high-quality medical services",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact Us",
+    "rights": "All rights reserved"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "bookings": "Bookings",
+    "filter": "Filter",
+    "date": "Date",
+    "doctor": "Doctor",
+    "actions": "Actions",
+    "delete": "Delete",
+    "noBookings": "No bookings found",
+    "login": "Login",
+    "password": "Password",
+    "loginBtn": "Login"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View"
+  }
+}
+
+
